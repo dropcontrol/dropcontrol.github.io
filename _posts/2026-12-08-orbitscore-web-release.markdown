@@ -12,7 +12,7 @@ original_lang: ja
 
 なんかやってるうちにやりすぎた感は否めないのですが、OrbitScore のWeb版を公開しました。ブラウザで動くライブコーディング環境です。
 
-https://orbitscore.io
+[https://orbitscore.io](https://orbitscore.io)
 
 まずはこちらのデモ動画で、実際の演奏の様子を見ていただけると嬉しいです。
 
@@ -42,9 +42,9 @@ OrbitScore は、多層的な時間構造を持つ音楽のためのドメイン
 
 ## 実験的なリリースです
 
-すべての機能はまだ開発中で、仕様もこれから変わっていく可能性があります。マニュアルはエディタ右上の「Manual」から読めます（ https://orbitscore.io/manual/ ）。まずは触ってみていただければと思います。
+すべての機能はまだ開発中で、仕様もこれから変わっていく可能性があります。マニュアルはエディタ右上の「Manual」から読めます（ [https://orbitscore.io/manual/](https://orbitscore.io/manual/) ）。まずは触ってみていただければと思います。
 
-開発の支援先として Buy Me a Coffee を用意しています。 https://www.buymeacoffee.com/sigcom
+開発の支援先として Buy Me a Coffee を用意しています。 [https://www.buymeacoffee.com/sigcom](https://www.buymeacoffee.com/sigcom)
 
 多彩なリズムが生まれますように！！
 全てのビートメイカーに幸あれ！！
@@ -55,7 +55,7 @@ OrbitScore は、多層的な時間構造を持つ音楽のためのドメイン
 
 It kind of got out of hand while I was building it, I have to admit — but OrbitScore Web is out. A live coding environment that runs in your browser.
 
-https://orbitscore.io
+[https://orbitscore.io](https://orbitscore.io)
 
 Please start with this demo video to see it in performance.
 
@@ -85,9 +85,9 @@ Through the bridge, Orbs Bridge, an LLM (Claude) can operate the editor via MCP 
 
 ## An experimental release
 
-Every feature is still in development, and the specification may change. The manual is available from "Manual" in the editor ( https://orbitscore.io/manual/ ). Please give it a try.
+Every feature is still in development, and the specification may change. The manual is available from "Manual" in the editor ( [https://orbitscore.io/manual/](https://orbitscore.io/manual/) ). Please give it a try.
 
-Support is available via Buy Me a Coffee: https://www.buymeacoffee.com/sigcom
+Support is available via Buy Me a Coffee: [https://www.buymeacoffee.com/sigcom](https://www.buymeacoffee.com/sigcom)
 
 May it give rise to rhythms of every kind!!
 And the best of luck to every beatmaker out there!!
